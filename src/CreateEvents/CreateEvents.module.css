@@ -1,0 +1,231 @@
+/* ================= PAGE ================= */
+
+.eventPage {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ================= CARD ================= */
+
+.eventCard {
+  max-width: 950px;
+  width: 100%;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* ================= IMAGE PREVIEW ================= */
+
+.eventPreview {
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.eventPreview::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.7),
+    rgba(0, 0, 0, 0.2)
+  );
+}
+
+/* ================= BADGE ================= */
+
+.badge {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: #ff5722;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  z-index: 2;
+}
+
+/* ================= FORM ================= */
+
+.eventForm {
+  padding: 35px;
+}
+
+/* ================= INPUT GROUP ================= */
+
+.inputGroup {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.inputGroup input,
+.inputGroup textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-family: inherit;
+}
+
+.inputGroup textarea {
+  resize: none;
+  min-height: 100px;
+}
+
+.inputGroup label {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  padding: 0 6px;
+  color: #999;
+  transition: 0.3s;
+  pointer-events: none;
+}
+
+.inputGroup input:focus + label,
+.inputGroup textarea:focus + label,
+.inputGroup input:not(:placeholder-shown) + label,
+.inputGroup textarea:not(:placeholder-shown) + label {
+  top: -8px;
+  font-size: 0.75rem;
+  color: #ff5722;
+}
+
+/* ================= ROWS ================= */
+
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+/* ================= PILLS ================= */
+
+.pillRow {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 0.85rem;
+}
+
+.pill:hover {
+  transform: translateY(-2px);
+}
+
+.pillActive {
+  background: #ff5722;
+  color: #fff;
+  border-color: #ff5722;
+}
+
+/* ================= IMAGE UPLOAD ================= */
+
+.uploadBox {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.uploadBtn {
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.uploadHint {
+  font-size: 0.75rem;
+  color: #777;
+}
+
+/* ================= PRICE ================= */
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.priceRow input {
+  width: 120px;
+  padding: 8px;
+}
+
+/* ================= SWITCH ================= */
+
+.switch {
+  width: 44px;
+  height: 22px;
+  position: relative;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  inset: 0;
+  background: #ccc;
+  border-radius: 22px;
+  cursor: pointer;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border-radius: 50%;
+  left: 2px;
+  bottom: 2px;
+  transition: 0.3s;
+}
+
+.switch input:checked + .slider {
+  background: #ff5722;
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(22px);
+}
+
+/* ================= SUBMIT BUTTON ================= */
+
+.submitBtn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}

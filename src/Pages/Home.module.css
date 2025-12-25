@@ -1,0 +1,154 @@
+.homeContainer {
+  /* background-color: #f5f5f5; */
+  min-height: 100vh;
+}
+
+/* ================= MAIN SLIDER ================= */
+
+.carousel {
+  position: relative;
+  width: 80%;
+  max-width: 900px;
+  margin: 30px auto;
+  overflow: hidden;
+}
+
+.slide img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* ================= ARROWS ================= */
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.left { left: 10px; }
+.right { right: 10px; }
+
+.arrow:hover {
+  background: rgba(0,0,0,0.7);
+}
+
+/* ================= EVENTS ================= */
+
+.upcomingEvents,
+.pastEvents {
+  max-width: 1100px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.upcomingCarousel,
+.pastCarousel {
+  position: relative;
+  overflow: hidden;
+}
+
+/* ================= TRACKS ================= */
+
+.upcomingTrack,
+.pastTrack {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.5s ease;
+}
+
+/* ================= EVENT CARD ================= */
+
+.eventCard {
+  min-width: 220px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  position: relative;
+}
+
+.eventCard img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.eventInfo {
+  padding: 12px;
+}
+
+.eventType {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 4px 10px;
+  background: #ff5722;
+  color: white;
+  border-radius: 6px;
+  font-size: 0.8rem;
+}
+
+/* ================= HOVER ================= */
+
+.hoverCard {
+  position: relative;
+}
+
+.hoverOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.hoverCard:hover .hoverOverlay {
+  opacity: 1;
+}
+
+.viewMoreBtn {
+  background: #e63946;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+/* ================= RATING ================= */
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.star {
+  color: #ccc;
+}
+
+.filled {
+  color: red;
+}
+
+.ratingValue {
+  font-size: 14px;
+}
+
+.reviewCount {
+  font-size: 13px;
+  color: #777;
+}
