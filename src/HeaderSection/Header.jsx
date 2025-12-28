@@ -38,6 +38,9 @@ function Header() {
             <li>
               <Link to="/create-event" onClick={() => setMenuOpen(false)}>Organise Your Event</Link>
             </li>
+            <li>
+              <Link to="/email-verification" onClick={() => setMenuOpen(false)}>Login</Link>
+            </li>
           </ul>
         </nav>
       </div>
